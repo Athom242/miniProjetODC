@@ -1,0 +1,32 @@
+.header {
+  width: 100%;
+  padding: 15px 30px;
+  background: #1f1f1f;
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* NAV dynamique */
+.nav {
+  display: flex;
+  gap: 15px;
+}
+
+.nav a {
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  background: #4f46e5;
+}

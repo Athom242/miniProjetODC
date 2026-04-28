@@ -1,0 +1,89 @@
+/* ===== Bloc (chapitres) ===== */
+.block {
+  padding: 15px;
+  border-left: 4px solid #4f46e5;
+  margin-bottom: 20px;
+}
+
+.block-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* ===== Recherche (théorie) ===== */
+.research {
+  margin-bottom: 15px;
+}
+
+.research h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.research ul {
+  padding-left: 20px;
+}
+
+.research li {
+  margin-bottom: 5px;
+}
+
+/* ===== Exercices ===== */
+.exercise {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-top: 10px;
+  background: #fafafa;
+}
+
+.exercise-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.exercise-features {
+  font-size: 14px;
+  color: #444;
+}
+
+
+.exerciseInner {
+
+
+
+  // .descr{
+
+  //     display: flex;
+  //   flex-direction: row;
+
+  //   position:relative;
+
+
+  //     button{
+  //   padding: 1rem;
+
+  //   display: inline-block;
+  // }
+  // }
+}
+
+
+.mainProject{
+
+  display: flex;
+  flex-direction: row;
+
+  .header{
+    
+    .title{
+
+    }
+  }
+
+  button{
+    padding: 1rem;
+  }
+
+}

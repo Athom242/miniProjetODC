@@ -1,0 +1,10 @@
+// Base globale du site
+@use "./base";
+@use "./layout";
+
+// Composants
+@use "./header";
+@use "./footer";
+
+// Sections dynamiques (tes blocs/exercices)
+@use "./blocks";
